@@ -605,8 +605,15 @@ async function loadBookDashboard(bookName) {
 }
 
 /* ── 能力清单（设置页） ── */
+const PLUGIN_VERSION = (() => {
+  try {
+    return JSON.parse(readFileSync(join(__dir, '..', '..', 'plugin.json'), 'utf8')).version || '1.11.1';
+  } catch {
+    return '1.11.1';
+  }
+})();
 const CAP = {
-  version: '1.9.2',
+  version: PLUGIN_VERSION,
   installed: [
     ['工具矩阵', '24 个 novel_* 工具已注册（MCP stdio + 侧栏直通双引擎）'],
     ['硬约束链', '阶段门禁 / 细纲审批 / 机审 / 内容门禁 / 提案制——判定权在代码'],

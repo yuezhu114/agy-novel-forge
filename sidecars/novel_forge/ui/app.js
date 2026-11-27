@@ -3185,7 +3185,7 @@
       var wrap = el('div', 'wrap');
 
       var c1 = el('div', 'card');
-      c1.appendChild(el('div', 'card-title', '🧩 已装配引擎与架构 (v' + (cap.version || '1.9.2') + ')'));
+      c1.appendChild(el('div', 'card-title', '🧩 已装配引擎与架构 (v' + (cap.version || '1.11.1') + ')'));
       var kvList = el('div', 'kv-list');
       kvList.style.marginTop = '8px';
       (cap.installed || []).forEach(function (kv) {
