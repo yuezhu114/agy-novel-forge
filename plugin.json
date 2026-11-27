@@ -1,0 +1,12 @@
+{
+  "name": "novel-forge",
+  "displayName": "小说锻炉",
+  "description": "AI 写长篇的工程化护栏：细纲对齐门禁、事实/关系/弧线/契约/阶梯账本、词汇禁区、题材承诺可机判条款、记账体检测与人感处方、伏笔追踪、机审与去 AI 味扫描。24 个 novel_* 工具 + 6 篇写作技法语料。",
+  "version": "1.11.1",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "huangziyuan-general",
+    "url": "https://github.com/huangziyuan-general"
+  },
+  "homepage": "https://github.com/yuezhu114/agy-novel-forge"
+}

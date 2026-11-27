@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>小说锻炉</title>
+<script src="/preload.js"></script>
+<link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+<div id="app">
+  <header id="head">
+    <div class="h-brand" id="brandBtn" title="返回书架首页">
+      <span class="h-icon">🔨</span>
+      <div class="h-titles">
+        <div class="h-title-row">
+          <span class="h-title">小说锻炉</span>
+          <span class="h-ver">v1.9.2</span>
+        </div>
+        <div class="h-sub" id="subTitle">载入中…</div>
+      </div>
+    </div>
+    <div class="h-actions">
+      <button class="h-btn" id="backHomeBtn" type="button" style="display:none" title="返回书架列表">‹ 书架</button>
+      <button class="h-btn" id="themeBtn" type="button" title="主题模式：自动跟随官方（点击可切换 浅色 / 深色 / 自动）">🌗</button>
+      <button class="h-btn" id="refreshBtn" type="button" title="刷新当前视图">↻ 刷新</button>
+      <button class="h-btn" id="gearBtn" type="button" title="设置与能力清单">⚙</button>
+    </div>
+  </header>
+  <main id="view"></main>
+</div>
+<script src="/app.js"></script>
+</body>
+</html>

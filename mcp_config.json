@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "novel-forge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/mcp/server.mjs"
+      ]
+    }
+  }
+}
